@@ -2,6 +2,10 @@
 
 An Excel VBA-based automation project designed to streamline HR data processing and reporting.
 
+## Dashboard Preview
+
+![HR Dashboard](HR_Dashboard.png)
+
 ## Project Overview
 
 This project demonstrates how Excel VBA can automate repetitive tasks involved in employee data processing, data quality validation, cleaning approvals, and HR reporting.
