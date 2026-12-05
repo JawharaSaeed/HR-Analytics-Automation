@@ -23,6 +23,7 @@ The project uses a fictional employee dataset for demonstration.
 - **Cleaning Execution & Logging:** Apply approved changes to a separate cleaned dataset and retain a cleaning log.
 - **Workforce Analytics:** Summarize employee headcount, employment status, salary, age, performance, and absence.
 - **Department & Job-Title Analysis:** Compare workforce measures across departments and job titles.
+- **Automated Insights:** Highlight notable patterns in workforce metrics and data quality.
 - **Interactive Dashboard:** Explore HR metrics and charts using PivotTables and slicers.
 - **VBA Automation:** Run repeatable data-processing and reporting tasks from Excel.
 
@@ -40,6 +41,16 @@ The dashboard includes measures such as:
 
 > Resigned share represents the proportion of resigned records in the dataset; it should not be interpreted as an annual attrition rate.
 
+## Automated Insights
+
+Based on the current sample dataset, the dashboard highlights these observations:
+
+- **Marketing has the highest resigned share:** 29.4% of its employee records are marked as resigned.
+- **IT has the highest average absence:** approximately 9.14 days.
+- **Data quality follow-up:** 1 employee record has a missing salary value.
+
+These insights are descriptive observations from the sample dataset. They indicate areas that may warrant further review; they do not establish the causes of resignation, absence, or missing data.
+
 ## Workflow
 
 1. Inspect the source employee dataset.
@@ -48,7 +59,7 @@ The dashboard includes measures such as:
 4. Review and approve or reject proposed corrections.
 5. Apply approved corrections to the cleaned dataset.
 6. Record changes in the cleaning log.
-7. Generate HR analytics.
+7. Generate HR analytics and automated insights.
 8. Explore workforce results in the interactive dashboard.
 
 ## Tools & Technologies
